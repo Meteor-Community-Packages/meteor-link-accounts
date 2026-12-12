@@ -37,7 +37,7 @@
     "@babel/eslint-parser": "^8.0.6",
     "@babel/preset-env": "^8.0.6",
     "@types/meteor": "^2.9.11",
-    "all-contributors-cli": "^6.26.1",
+    "all-contributors-cli": "^7.0.4",
     "standard": "^17.1.2"
   },
   "dependencies": {}
